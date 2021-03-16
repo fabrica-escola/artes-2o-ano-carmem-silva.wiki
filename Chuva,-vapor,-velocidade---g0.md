@@ -25,3 +25,4 @@ def setup():
         text("ponte", 400 + n * 20, 250 + n * 50)
 
 ```
+![](https://drive.google.com/file/d/1qZlZQZ857v3a5GQfU3Q7nvD4pu27f_AU/view?usp=sharing)
