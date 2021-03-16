@@ -1,1 +1,1 @@
-a
+A palavra pixel é uma combinação dos termos “picture” e “element”. Ou seja, “elemento de imagem”. É a menor unidade de uma imagem digital, independente de sua fonte. Se você pegar uma foto e fizer uma aproximação (zoom), verá uma série de quadradinhos que a compõem. Cada um desses quadros é um pixel.![](http://educazionetecnica.dantect.it/wp-content/uploads/2012/11/pixel1.gif)
