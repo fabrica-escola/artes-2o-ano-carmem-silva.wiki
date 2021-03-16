@@ -1,7 +1,4 @@
-```Python```
-
-
-
+```Python
 
 def setup():
     size(256, 256)
