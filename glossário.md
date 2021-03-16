@@ -17,6 +17,8 @@
 
 [[Solúvel]] Juli Talib
 
+[[Pixel]] - Violeta 
+
 
 
 
