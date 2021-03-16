@@ -1,5 +1,3 @@
-
-
 def setup():
     size(256, 256)
 
