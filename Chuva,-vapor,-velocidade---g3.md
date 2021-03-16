@@ -23,4 +23,5 @@ def fundo_degrade(cor_a, cor_b):
         cor_c = lerpColor(cor_a, cor_b, t)
         stroke(cor_c)
         line(0, i, 256, i)
+´´´
         
