@@ -15,7 +15,7 @@
 
 
 
-[[Solúvel]] Juli Talib
+[[Solúvel]] Julio Talib
 
 [[Pixel]] - Violeta 
 
