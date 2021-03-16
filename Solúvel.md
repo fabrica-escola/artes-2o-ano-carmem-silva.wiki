@@ -1,0 +1,1 @@
+Solúveis: aqueles que se dissolvem no solvente. O cloreto de sódio (soluto), por exemplo, é solúvel na água (solvente); Pouco solúveis: aqueles que apresentam dificuldade de se dissolver no solvente. ... Insolúveis: aqueles não se dissolvem no solvente.![](https://s1.static.brasilescola.uol.com.br/be/conteudo/images/665244c43e3543899122bb244f70b02e.jpg)
