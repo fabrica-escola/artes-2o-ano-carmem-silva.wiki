@@ -1,8 +1,8 @@
 Que deixa passar a luz, não permitindo que se vejam nitidamente os objetos através de sua espessura; diáfano: os vidros despolidos são translúcidos.
 
-- ****[Figurado] Que é claro, incontestável; notório, transparente: provas translúcidas; inteligência translúcida. 
-- [Figurado] Com uma luz muito leve; sutilmente iluminado: um amanhecer translúcido. 
-- [Figurado] Repleto de cultura, de conhecimento; culto: pessoa de personalidade translúcida.
+- **[Figurado]** = Que é claro, incontestável; notório, transparente: provas translúcidas; inteligência translúcida. 
+- **[Figurado]** = Com uma luz muito leve; sutilmente iluminado: um amanhecer translúcido. 
+- **[Figurado]** = Repleto de cultura, de conhecimento; culto: pessoa de personalidade translúcida.
 
 - Etimologia: A palavra translúcido deriva do latim "translucidus", com o sentido de transparente, diáfano. 
 
