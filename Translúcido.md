@@ -1,17 +1,17 @@
 Que deixa passar a luz, não permitindo que se vejam nitidamente os objetos através de sua espessura; diáfano: os vidros despolidos são translúcidos.
 
-## [Figurado] Que é claro, incontestável; notório, transparente: provas translúcidas; inteligência translúcida. 
-[Figurado] Com uma luz muito leve; sutilmente iluminado: um amanhecer translúcido. 
-[Figurado] Repleto de cultura, de conhecimento; culto: pessoa de personalidade translúcida.
+- [Figurado] Que é claro, incontestável; notório, transparente: provas translúcidas; inteligência translúcida. 
+- [Figurado] Com uma luz muito leve; sutilmente iluminado: um amanhecer translúcido. 
+- [Figurado] Repleto de cultura, de conhecimento; culto: pessoa de personalidade translúcida.
 
-Etimologia: A palavra translúcido deriva do latim "translucidus", com o sentido de transparente, diáfano. 
+- Etimologia: A palavra translúcido deriva do latim "translucidus", com o sentido de transparente, diáfano. 
 
-Sinônimos: transluzente, diáfano, límpido, transparente, notório, embaçado, embaciado.
+- Sinônimos: transluzente, diáfano, límpido, transparente, notório, embaçado, embaciado.
 
-Classe gramatical: adjetivo 
+- Classe gramatical: adjetivo 
 
-Separação silábica: trans-lú-ci-do 
+- Separação silábica: trans-lú-ci-do 
 
-Plural: translúcidos 
+- Plural: translúcidos 
 
-Feminino: translúcida
+- Feminino: translúcida
