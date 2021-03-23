@@ -17,4 +17,4 @@ Que deixa passar a luz, não permitindo que se vejam nitidamente os objetos atra
 - **Feminino:** translúcida
 
 ### Exemplos
-![](https://www.tecnosilbr.com.br/wp-content/uploads/2018/02/concreto-translucido.jpg)
+                              ![](https://www.riopaivavidros.com.br/wp-content/uploads/2019/06/vidro-trasnl%C3%BAcido.jpg)
