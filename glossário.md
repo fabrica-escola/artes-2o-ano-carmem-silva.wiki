@@ -8,6 +8,8 @@
 
 [[Indentação]] - João Pedro
 
+[[Translúcido]] - João Pedro
+
 [[Intervenção Urbana]] - João Gabriel
 
 [[Solúvel]] Julio Talib
