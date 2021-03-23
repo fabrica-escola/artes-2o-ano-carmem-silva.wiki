@@ -1,2 +1,1 @@
 - https://www.espacoarte.com.br/obras/4713-vibracoes?orientacao=todas&pg_desenho=5&tamanho=todos
-![](https://espacoartemmizrahi.s3.amazonaws.com/uploads/production/artwork/photo/4713/vibracoes-arcangelo-ianelli.jpg)
