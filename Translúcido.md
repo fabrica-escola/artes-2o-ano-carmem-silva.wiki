@@ -8,13 +8,6 @@ Que deixa passar a luz, não permitindo que se vejam nitidamente os objetos atra
 
 - **Sinônimos:** transluzente, diáfano, límpido, transparente, notório, embaçado, embaciado.
 
-- **Classe gramatical:** adjetivo 
-
-- **Separação silábica:** trans-lú-ci-do 
-
-- **Plural:** translúcidos 
-
-- **Feminino:** translúcida
-
 ### Exemplos
 ![](https://www.riopaivavidros.com.br/wp-content/uploads/2019/06/vidro-trasnl%C3%BAcido.jpg)
+![concreto-translucido](https://user-images.githubusercontent.com/69642539/112181209-fd13d980-8bda-11eb-886b-0320de51b7b0.jpg)
