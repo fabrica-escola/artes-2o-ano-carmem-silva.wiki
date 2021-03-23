@@ -1,5 +1,7 @@
 ## Glossário ilustrado do eixo artes
 
+[[Ianelli]] - Arcangelo Ianelli
+
 [[Turner]] - William Turner, artista inglês (pintor, aquarelista, gravador)
 
 [[Solução]]
