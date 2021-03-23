@@ -37,3 +37,5 @@ def setup():
 
 ```
 ![releitura_degrade_espaco](https://user-images.githubusercontent.com/69642539/112176772-2599d480-8bd7-11eb-82d6-dd190f63e993.png)
+
+[[Obra Original]] - Vibrações
