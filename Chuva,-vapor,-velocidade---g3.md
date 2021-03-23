@@ -1,4 +1,8 @@
+![g3](https://user-images.githubusercontent.com/3694604/112154011-a26e8380-8bc2-11eb-9c61-29592189bd9f.png)
+
+
 ```Python
+
 def setup():
     size(256, 256) # area de desenho 256 largura x 256 altura
     # neste momento são inventadas duas variáveis automágicamente
@@ -37,4 +41,3 @@ def keyPressed():
         
 ´´´
 
-![g3](https://user-images.githubusercontent.com/3694604/112154011-a26e8380-8bc2-11eb-9c61-29592189bd9f.png)
