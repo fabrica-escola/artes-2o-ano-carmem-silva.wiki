@@ -1,11 +1,15 @@
 ```Python
+# Código do grupo 2
 
-def setup():
-    createCanvas(200, 200)
-    background(160)
+def setup():  # (configuração) ajustes iniciais
+    size(200, 200) # createCanvas (tamanho da área de desnho)
+    background(200)  # fundo cinza 200, 200, 200
 
 def draw():
-    fill('yellow')
     background(200)
-    r = sin(frameCount / 60) * 50 + 50
+    fill(255, 255, 0)  # equivale amarelo 'yellow'
+    textSize(60)
+    r = sin(frameCount / 60.0) * 50 + 50
+    # text(r, 20, 40)
     ellipse(100, 100, r, r)
+```
