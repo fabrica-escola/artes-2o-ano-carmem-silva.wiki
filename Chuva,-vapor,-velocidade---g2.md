@@ -13,3 +13,5 @@ def draw():
     # text(r, 20, 40)
     ellipse(100, 100, r, r)
 ```
+
+![g2](https://user-images.githubusercontent.com/3694604/112150347-bb753580-8bbe-11eb-8db8-e9f27ee893f9.gif)
