@@ -1,6 +1,6 @@
 ## Glossário ilustrado do eixo artes
 
-[[Turner]] - artista
+[[Turner]] - William Turner, artista inglês (pintor, aquarelista, gravador)
 
 [[Solução]]
 
@@ -11,6 +11,8 @@
 [[Solúvel]] Julio Talib
 
 [[Pixel]] - Violeta 
+
+[[Degradê]] - Alexandre
 
 
 
