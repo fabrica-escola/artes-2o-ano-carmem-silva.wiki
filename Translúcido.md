@@ -11,3 +11,4 @@ Que deixa passar a luz, não permitindo que se vejam nitidamente os objetos atra
 ### Exemplos
 ![](https://www.riopaivavidros.com.br/wp-content/uploads/2019/06/vidro-trasnl%C3%BAcido.jpg)
 ![concreto-translucido](https://user-images.githubusercontent.com/69642539/112181209-fd13d980-8bda-11eb-886b-0320de51b7b0.jpg)
+![](https://pt-static.z-dn.net/files/de0/8fbed837705e10d2c56177699ff8fede.jpg)
