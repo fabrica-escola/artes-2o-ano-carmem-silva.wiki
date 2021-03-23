@@ -1,6 +1,5 @@
 ```Python
-
-g0(releitura da obra)
+# g0(releitura da obra)
 
 preto = color(0)
 bege = color(255,228,181)
@@ -25,3 +24,4 @@ def setup():
         text("ponte", 400 + n * 20, 250 + n * 50)
 
 ```
+![imagem do grupo 0](https://user-images.githubusercontent.com/3694604/112145922-b8c41180-8bb9-11eb-80b8-8fad34738de3.png)
