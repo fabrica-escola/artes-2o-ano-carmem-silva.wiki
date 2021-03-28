@@ -1,4 +1,4 @@
-´´´python 
+```Python 
 
 def setup():
     size(450, 256) # area de desenho 256 largura x 256 altura
@@ -35,3 +35,5 @@ def fundo_degrade_vertical(cor_a, cor_b):
         
 def keyPressed():
     saveFrame("g3.png")
+
+```
