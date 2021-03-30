@@ -10,6 +10,8 @@
 
 [[Translúcido]] - João Pedro
 
+[[Adesão e Coesão]] - João Pedro
+
 [[Intervenção Urbana]] - João Gabriel
 
 [[Solúvel]] Julio Talib
@@ -19,7 +21,3 @@
 [[Degradê]] - Alexandre
 
 [[Tensão Superficial]] - Atividade 2021_03_30
-
-
-
-
