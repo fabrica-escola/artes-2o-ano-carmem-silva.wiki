@@ -5,3 +5,5 @@ Illustrações produzidas pelas pessoas
 [[Alexandre Villares | TensaoSuperficial-AlexandreV]]
 
 [[Pedro Italiani | TensãoSuperficial-Pedro Italiani]] 
+
+[[Luana Midori | TensaoSuperficial-Midori]]
