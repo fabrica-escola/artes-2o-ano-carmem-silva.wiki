@@ -9,5 +9,3 @@ Illustrações produzidas pelas pessoas
 [[Luana Midori | TensaoSuperficial-Midori]]
 
 [[João Pedro | TensãoSuperficial-João Pedro]] 
-
-[[ Benjamim | TensãoSuperficial-Benjamim ]]
