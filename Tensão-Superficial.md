@@ -7,3 +7,5 @@ Illustrações produzidas pelas pessoas
 [[Pedro Italiani | TensãoSuperficial-Pedro Italiani]] 
 
 [[Luana Midori | TensaoSuperficial-Midori]]
+
+[[João Pedro | TensãoSuperficial-João Pedro]] 
