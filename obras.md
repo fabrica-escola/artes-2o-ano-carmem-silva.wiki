@@ -34,3 +34,5 @@ def fundo_degrade_horizontal(cor_a, cor_b):
         line(i, 0, i, height) # line(x1, y1, x2, y2)
 
 ```
+
+![image](https://user-images.githubusercontent.com/69651074/113016351-c6970b00-9154-11eb-9ac5-cc2b83a0d2c7.png)
