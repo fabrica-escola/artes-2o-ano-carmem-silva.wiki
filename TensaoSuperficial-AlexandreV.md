@@ -1,0 +1,1 @@
+![tensao superficial Alexandre](https://user-images.githubusercontent.com/3694604/113008058-183b9780-914d-11eb-9a47-19f2aa8c064f.png)
