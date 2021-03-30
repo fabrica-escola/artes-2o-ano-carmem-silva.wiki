@@ -19,3 +19,5 @@ Illustrações produzidas pelas pessoas
 [[ Guilherme Rezende | TensaoSuperficial-Guilherme Rezende]]
 
 [[Antônio | TensaoSuperficial-Antônio]]
+
+[[ Joana | TensaoSuperficial-Joana]]
