@@ -1,2 +1,0 @@
-[[Duda / TensãoSuperficial-Duda]]
-
