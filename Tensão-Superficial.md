@@ -13,3 +13,5 @@ Illustrações produzidas pelas pessoas
 [[ Benjamim | TensãoSuperficial-Benjamim ]]
 
 [[Violeta | TensãoSuperficial-Violeta]] 
+
+[[ Duda | TensaoSuperficial-Duda]]
