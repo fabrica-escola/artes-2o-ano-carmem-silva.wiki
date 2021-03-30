@@ -1,3 +1,5 @@
+```Python 
+
 def setup():
     size(500, 256) # area de desenho 256 largura x 256 altura
     # neste momento são inventadas duas variáveis automágicamente
@@ -30,3 +32,5 @@ def fundo_degrade_horizontal(cor_a, cor_b):
         cor_c = lerpColor(cor_a, cor_b, t)
         stroke(cor_c)  # cor da linha (traço)
         line(i, 0, i, height) # line(x1, y1, x2, y2)
+
+```
