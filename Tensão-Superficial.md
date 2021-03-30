@@ -15,3 +15,5 @@ Illustrações produzidas pelas pessoas
 [[Violeta | TensãoSuperficial-Violeta]] 
 
 [[ Duda | TensaoSuperficial-Duda]]
+
+[[ Guilherme Rezende | TensaoSuperficial-Guilherme Rezende]]
