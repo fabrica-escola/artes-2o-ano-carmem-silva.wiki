@@ -1,0 +1,1 @@
+![desenho(tensão superficial)](https://user-images.githubusercontent.com/69642539/113013173-db25d400-9151-11eb-9ff0-336935994656.jpg)
