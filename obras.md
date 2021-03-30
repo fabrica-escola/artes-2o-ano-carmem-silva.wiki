@@ -36,3 +36,7 @@ def fundo_degrade_horizontal(cor_a, cor_b):
 ```
 
 ![image](https://user-images.githubusercontent.com/69651074/113016351-c6970b00-9154-11eb-9ac5-cc2b83a0d2c7.png)
+
+
+
+original- ![image](https://user-images.githubusercontent.com/69651074/113016640-11188780-9155-11eb-86f5-2ab3b1832ba8.png)
