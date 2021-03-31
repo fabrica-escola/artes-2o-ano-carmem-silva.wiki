@@ -1,4 +1,4 @@
-## Glossário ilustrado do eixo artes
+## Glossário Ilustrado do Eixo Artes
 
 [[Ianelli]] - Arcangelo Ianelli
 
