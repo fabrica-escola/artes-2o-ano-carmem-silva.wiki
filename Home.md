@@ -1,3 +1,3 @@
-# Wiki artes 2º ano Carmen Silva
+# Wiki Artes 🎨 - 2º ano Carmen Silva
 
 [[glossário]]
