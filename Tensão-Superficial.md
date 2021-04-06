@@ -24,6 +24,8 @@ Illustrações produzidas pelas pessoas
 
 [[Alexandre Villares | TensaoSuperficial-AlexandreV]]
 
+[[João Gabriel | TensãoSuperficial-João Gabriel]] 
+
 Resultado do caça palavras:
 ![Resultado do caça palavras](https://user-images.githubusercontent.com/3694604/113714642-fe570300-96be-11eb-9300-4202643f6e9c.png)
 
