@@ -22,6 +22,8 @@ Illustrações produzidas pelas pessoas
 
 [[ Joana | TensaoSuperficial-Joana]]
 
+[[ Beatriz Delfim | TensaoSuperficial-Bia]]
+
 [[Alexandre Villares | TensaoSuperficial-AlexandreV]]
 
 [[João Gabriel | TensãoSuperficial-João Gabriel]] 
