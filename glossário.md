@@ -24,6 +24,4 @@
 
 [[Micela]] - Cecila Amaro
 
-[[Micela]] - Cecila Amaro
-
 [[PET]] - Cecila Amaro
