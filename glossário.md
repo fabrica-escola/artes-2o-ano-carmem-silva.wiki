@@ -4,7 +4,7 @@
 
 [[Turner]] - William Turner, artista inglês (pintor, aquarelista, gravador)
 
-[[Solução]]
+[[Solução]] - João Pedo
 
 [[Indentação]] - João Pedro
 
