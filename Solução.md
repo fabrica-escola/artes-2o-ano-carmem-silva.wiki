@@ -1,2 +1,2 @@
 É a mistura de diversas substâncias que podem ser gasosas, líquidas ou sólidas, sendo que a substância que se dissolve é chamada de soluto e a que dissolve a outra é o solvente. A mistura dessas diversas substâncias pode criar diversas soluções que podem ser classificadas de acordo com as fases, em heterogênea(mais de uma fase) e homogênea(apenas uma).
-                ![formacaosolucaoquimica](https://user-images.githubusercontent.com/69642539/114075526-027c4f80-987c-11eb-9322-253a6c300940.jpg)
+![formacaosolucaoquimica](https://user-images.githubusercontent.com/69642539/114075526-027c4f80-987c-11eb-9322-253a6c300940.jpg)
