@@ -1,3 +1,6 @@
+- Tipos de Podcast
+   - https://www.agenciaimma.com.br/conheca-os-diferentes-tipos-de-podcasts/
+
 - Nome do Podcast
    - descrição do podcast
    - Vinheta / Arte ilustrativa
