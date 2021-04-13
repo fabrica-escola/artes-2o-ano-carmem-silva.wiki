@@ -6,4 +6,4 @@
 
 [[obras]] - Duda
 
-[[releitura]] - Midori
+[[degradê]] - Midori
