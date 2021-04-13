@@ -22,3 +22,5 @@ def setup():
         stroke(cor)
         point(x, y)
 ```
+
+![image](https://user-images.githubusercontent.com/64219558/114579903-b6068a80-9c54-11eb-9d73-d7132b4cdc0f.png)
