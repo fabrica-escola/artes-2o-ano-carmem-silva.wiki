@@ -1,4 +1,5 @@
 É a massa molecular de uma substância, sendo medida em gramas, ou seja, indica quantidade e é contido em qualquer substância, sendo que seu valor é 6,02 x 10²³ entidades(partículas, átomos, moléculas, etc.). A palavra deriva do alemão, sendo a abreviação da palavra Molekulargewicht(Peso Molecular) e a quantidade de moléculas é chamada de número de Avogadro (em homenagem ao físico italiano Amedeo Avogadro que proporcionou grandes contribuições para a teoria molecular), além disso, o mol é muito utilizado para o cálculo estequiométrico.
 ![mol_mapa_conceitual](https://user-images.githubusercontent.com/69642539/117028741-5ee45a80-acd4-11eb-8dd7-bf9c3cf8447c.jpeg)
+![Avogrado](https://user-images.githubusercontent.com/69642539/117029753-580a1780-acd5-11eb-95dd-cb7065910910.jpg)
 ![valor de mol](https://user-images.githubusercontent.com/69642539/117029002-9eab4200-acd4-11eb-8c9b-5998c01d4e15.jpg)
 ![Amedeo Avogadro](https://user-images.githubusercontent.com/69642539/117029195-cc908680-acd4-11eb-948f-17298642f25b.jpg)
