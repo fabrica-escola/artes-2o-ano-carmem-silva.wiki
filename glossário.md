@@ -4,7 +4,7 @@
 
 [[Turner]] - William Turner, artista inglês (pintor, aquarelista, gravador)
 
-[[Solução]] - João Pedo
+[[Solução]] - João Pedro
 
 [[Indentação]] - João Pedro
 
@@ -13,6 +13,8 @@
 [[Adesão e Coesão]] - João Pedro
 
 [[Molécula]] - João Pedro
+
+[[Mol]] - João Pedro
 
 [[Intervenção Urbana]] - João Gabriel
 
