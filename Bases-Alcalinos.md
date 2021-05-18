@@ -1,4 +1,4 @@
-Ilustrações e definições produzidas pelos grupos sobre bases/alcalinos:
+Ilustrações com retículas e definições produzidas pelos grupos sobre bases/alcalinos:
 
 [[G1 | Bases/Alcalinos-Grupo 1]]
 
