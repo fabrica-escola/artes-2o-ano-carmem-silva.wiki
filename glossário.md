@@ -20,6 +20,10 @@
 
 [[Intervenção Urbana]] - João Gabriel
 
+[[íons]] (química)
+  - [[Cátions]]
+  - [[Ânions]]
+
 [[Micela]] (química) - Cecila Amaro
 
 [[Mol]] (química) - João Pedro
