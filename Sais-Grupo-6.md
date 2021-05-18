@@ -1,4 +1,3 @@
 São o resultado da reação de um ácido com uma base que é chamada de neutralização ou salificação e forma água junto com o sal, ou seja, os sais são compostos iônicos que possuem um cátion diferente de H+ e um ânion diferente de OH-. Eles têm como características: serem compostos iônicos(formados por aglomerados de íons e não por moléculas), ter um sabor salgado(quase sempre venenoso), ser sólido e cristalino, conduzir corrente elétrica em solução, sofrer fusão e ebulição em altas temperaturas, ser solúvel em água (exceções: alguns sulfetos, cloretos, brometos e iodetos com os cátions: Ag+, Hg22+ e Pb2+, etc.)
-
 ![sal-grosso-colher-aninha](https://user-images.githubusercontent.com/69642539/118679671-72afb680-b7d4-11eb-87f3-689c266bb785.jpg)
 ![reticula_sal_aninha](https://user-images.githubusercontent.com/69642539/118679737-83f8c300-b7d4-11eb-8d71-e155b27bca90.png)
