@@ -1,4 +1,4 @@
-Ilustrações e definições produzidas pelos grupos sobre sais:
+Ilustrações com retículas e definições produzidas pelos grupos sobre sais:
 
 [[G1 | Sais-Grupo 1]]
 
