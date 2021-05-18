@@ -1,39 +1,44 @@
 ## Glossário Ilustrado do Eixo Artes
 
-[[Ianelli]] - Arcangelo Ianelli
 
-[[Turner]] - William Turner, artista inglês (pintor, aquarelista, gravador)
 
-[[Solução]] - João Pedro
 
-[[Indentação]] - João Pedro
 
-[[Translúcido]] - João Pedro
+
+Ácidos, bases e sais (química) -  Atividade Retícula 2021_05_18
+- [[Ácidos]]  
+- [[Sais]] 
+- [[Bases/Alcalinos]] 
 
 [[Adesão e Coesão]] - João Pedro
 
-[[Molécula]] - João Pedro
+[[Degradê]] - Alexandre
 
-[[Mol]] - João Pedro
+[[Ianelli]] (artista) - Arcangelo Ianelli
 
-[[Retícula]] - João Pedro
+[[Indentação]] (programação) - João Pedro
 
 [[Intervenção Urbana]] - João Gabriel
 
-[[Solúvel]] Julio Talib
+[[Micela]] (química) - Cecila Amaro
+
+[[Mol]] (química) - João Pedro
+
+[[Molécula]] (química) - João Pedro
+
+[[PET]] (química) - Cecila Amaro
 
 [[Pixel]] - Violeta 
 
-[[Degradê]] - Alexandre
+[[Retícula]] - João Pedro
+
+[[Solução]] (química) - João Pedro
+
+[[Solúvel]] (química) - Julio Talib
 
 [[Tensão Superficial]] - Atividade 2021_03_30
 
-[[Micela]] - Cecila Amaro
+[[Translúcido]] - João Pedro
 
-[[PET]] - Cecila Amaro
+William [[Turner]] (pintor, aquarelista e gravador inglês)
 
-[[Ácidos]] - Atividade Retícula 2021_05_18
-
-[[Bases/Alcalinos]] - Atividade Retícula 2021_05_18
-
-[[Sais]] - Atividade Retícula 2021_05_18
