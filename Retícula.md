@@ -2,4 +2,4 @@ Na área das Artes Gráficas(gravuras), mais especificamente em fotogravura, é 
 ![reticulas_exemplos](https://user-images.githubusercontent.com/69642539/118680766-637d3880-b7d5-11eb-8a6b-2043ff7e2f6d.png)
 ![reticula-em-elipse-olho](https://user-images.githubusercontent.com/69642539/118681588-12ba0f80-b7d6-11eb-8407-fc53b7c156d3.png)
 ![reticula_braba](https://user-images.githubusercontent.com/69642539/118681064-a808d400-b7d5-11eb-8224-76e27561be27.jpg)
-![obra_reticula](https://user-images.githubusercontent.com/69642539/118681843-49902580-b7d6-11eb-9da1-eca4100b4d7a.jpg)
+![pop_art_reticula](https://user-images.githubusercontent.com/69642539/118682033-75131000-b7d6-11eb-969f-925cc5612760.jpg)
