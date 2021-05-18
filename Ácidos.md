@@ -1,4 +1,4 @@
-Ilustrações e definições produzidas pelos grupos sobre ácidos:
+Ilustrações com retículas e definições produzidas pelos grupos sobre ácidos:
 
 [[G1 | Ácidos-Grupo 1]]
 
