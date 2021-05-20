@@ -3,7 +3,7 @@
 Ácidos, bases e sais (Química) - Atividade Retícula 2021_05_18
 - [[Ácidos]]
 - [[Sais]]
-- [[Bases]]
+- [[Bases/Alcalinos]]
 
 [[Adesão e Coesão]] (Química, Física e Biologia) - João Pedro
 
