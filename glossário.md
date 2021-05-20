@@ -1,49 +1,43 @@
 ## Glossário Ilustrado do Eixo Artes
 
+Ácidos, bases e sais (Química) - Atividade Retícula 2021_05_18
+- [[Ácidos]]
+- [[Sais]]
+- [[Bases]]
 
+[[Adesão e Coesão]] (Química, Física e Biologia) - João Pedro
 
+[[Degradê]] (Técnica e Programação) - Alexandre
 
+[[Ianelli]] (Artista) - Arcangelo Ianelli
 
+[[Indentação]] (Programação) - João Pedro
 
-Ácidos, bases e sais (química) -  Atividade Retícula 2021_05_18
-- [[Ácidos]]  
-- [[Sais]] 
-- [[Bases/Alcalinos]] 
+[[Intervenção Urbana]] (Artes) - João Gabriel
 
-[[Adesão e Coesão]] - João Pedro
-
-[[Degradê]] - Alexandre
-
-[[Ianelli]] (artista) - Arcangelo Ianelli
-
-[[Indentação]] (programação) - João Pedro
-
-[[Intervenção Urbana]] - João Gabriel
-
-[[íons]] (química)
+[[Íons]] (Química)
   - [[Cátions]]
   - [[Ânions]]
 
-[[Micela]] (química) - Cecila Amaro
+[[Micela]] (Química) - Cecília Amaro
 
-[[Mol]] (química) - João Pedro
+[[Mol]] (Química) - João Pedro
 
-[[Molécula]] (química) - João Pedro
+[[Molécula]] (Química) - João Pedro
 
-[[PET]] (química) - Cecila Amaro
+[[PET]] (Química) - Cecília Amaro
 
-[[Pixel]] - Violeta 
+[[Pixel]] (Programação) - Violeta
 
-[[Retícula]] - João Pedro
+[[Retícula]] (Programação) - João Pedro
 
-[[Solução]] (química) - João Pedro
+[[Solução]] (Química) - João Pedro
 
-[[Solúvel]] (química) - Julio Talib
+[[Solúvel]] (Química) - Julio Talib
 
 [[Tensão Superficial]] - Atividade 2021_03_30
 
-[[Translúcido]] - João Pedro
+[[Translúcido]] (Técnica e Ótica) - João Pedro
 
 William [[Turner]] (pintor, aquarelista e gravador inglês)
   - Atividade "Chuva, vapor, velocidade" 2021_04_07
-
