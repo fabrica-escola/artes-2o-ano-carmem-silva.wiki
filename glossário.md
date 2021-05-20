@@ -18,6 +18,7 @@
 [[Íons]] (Química)
   - [[Cátions]]
   - [[Ânions]]
+  - [[Valência]]
 
 [[Micela]] (Química) - Cecília Amaro
 
