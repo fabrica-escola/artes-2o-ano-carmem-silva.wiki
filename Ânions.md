@@ -1,0 +1,2 @@
+Um ânion é um íon com carga negativa. Eles são ametais que se ligam a metais formando a ligação iônica, quando em ligação, esses ametais, por terem alta eletronegatividade, tendem a atrair elétrons do metal com o qual está se ligando, então esse metal se transforma num cátion (carga positiva), pois perde elétrons e esse ametal se transforma num ânion(carga negativa), pois ganha elétrons
+![geracao_anion_clubedaquimica](https://user-images.githubusercontent.com/69642539/119184960-6fbefb00-ba4c-11eb-92c9-061c3fed29f0.png)
