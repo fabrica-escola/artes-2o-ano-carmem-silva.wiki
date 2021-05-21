@@ -1,0 +1,2 @@
+Um íon é uma espécie química eletricamente carregada, que resulta de um átomo ou molécula que perdeu ou ganhou elétrons,ou seja,é um átomo carregado eletricamente ou conjunto de átomos que apresenta carga elétrica, podendo essa carga ser tanto positiva, quanto negativa
+![Íons-scaled](https://user-images.githubusercontent.com/69642539/119184526-dbed2f00-ba4b-11eb-81d6-2b3ad68b5cf8.jpg)
