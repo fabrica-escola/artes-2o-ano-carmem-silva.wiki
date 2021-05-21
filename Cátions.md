@@ -1,0 +1,2 @@
+O cátion é um íon com carga positiva. É qualquer espécie monoatômica ou poliatômica cuja carga seja igual ou um múltiplo da carga do próton. É formado pela perda de elétrons da camada de valência de um átomo
+![geracao_cation_clubedaquimica](https://user-images.githubusercontent.com/69642539/119184727-24a4e800-ba4c-11eb-92ee-1d2c15a824ac.png)
