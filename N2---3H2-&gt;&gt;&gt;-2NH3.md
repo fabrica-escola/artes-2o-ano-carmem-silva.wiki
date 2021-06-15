@@ -1,4 +1,4 @@
-# Reação animada com programação 
+# # Reação animada com programação 
 elementos = [
     ("N", (100, 200), (300, 230)),  # símbolo, (x1, y1), (x2, y2)
     ("N", (100, 230), (300, 350)),
@@ -22,4 +22,4 @@ def draw():
         fill(0)   # preto
         x3 = map(mouseX, 0, width, x1, x2)
         y3 = map(mouseX, 0, width, y1, y2)
-        text(nome, x3, y3)
+        text(nome, x3, y3)# 
