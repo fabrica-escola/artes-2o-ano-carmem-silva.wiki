@@ -38,6 +38,8 @@
 
 [[Solúvel]] (Química) - Julio Talib
 
+[[Tabela periódica dos elementos]]
+
 [[Tensão Superficial]] - Atividade 2021_03_30
 
 [[Translúcido]] (Técnica e Ótica) - João Pedro
