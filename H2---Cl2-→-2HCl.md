@@ -1,2 +1,2 @@
-Formação do cloreto De hidrogênio que é um gás incolor, de odor pungente, cuja solução aquosa é o ácido clorídrico:
+Formação do cloreto de hidrogênio que é um gás incolor, de odor pungente, cuja solução aquosa é o ácido clorídrico:
 ![balanceamento_quimico_jp](https://user-images.githubusercontent.com/69642539/122087478-22c80d80-cddb-11eb-8d12-0bffa39eb30e.gif)
