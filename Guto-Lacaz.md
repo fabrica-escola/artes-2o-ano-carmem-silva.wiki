@@ -1,2 +1,3 @@
+Frases da entrevista eleitas por vocês:
 
-Frases da entrevista eleitas por vocês
+[[João Pedro - Projeto “Piscinas no Pinheiros”]]
