@@ -1,1 +1,2 @@
 ![tabela_periodica_jp](https://user-images.githubusercontent.com/69642539/122094337-6ffbad80-cde2-11eb-9e4e-9e932dc7034b.png)
+![tabela_periodica_espiral_jp](https://user-images.githubusercontent.com/69642539/122094418-8c97e580-cde2-11eb-9349-ec86e80dfaf2.png)
