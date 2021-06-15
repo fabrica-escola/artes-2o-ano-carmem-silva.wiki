@@ -9,3 +9,5 @@
 [[Animação PI]]
 
 [[N2 + O2 --> 2NO]]
+
+[[H2 + Cl2 → 2HCl]] - Formação do Cloreto de Hidrogênio(Gás Incolor) - (João Pedro)
