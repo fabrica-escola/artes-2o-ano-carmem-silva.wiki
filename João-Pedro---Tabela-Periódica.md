@@ -1,0 +1,1 @@
+![tabela_periodica_jp](https://user-images.githubusercontent.com/69642539/122094337-6ffbad80-cde2-11eb-9e4e-9e932dc7034b.png)
