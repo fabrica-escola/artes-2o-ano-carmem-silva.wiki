@@ -11,6 +11,8 @@
 
 [[Degradê]] (Técnica e Programação) - Alexandre
 
+[[Guto Lacaz]]
+
 [[Ianelli]] (Artista) - Arcangelo Ianelli
 
 [[Indentação]] (Programação) - João Pedro
