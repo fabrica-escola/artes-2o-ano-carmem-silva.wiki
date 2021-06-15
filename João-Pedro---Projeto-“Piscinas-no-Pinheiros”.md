@@ -1,0 +1,5 @@
+![projeto-piscinas-no-pinheiros](https://user-images.githubusercontent.com/69642539/122096380-e13c6000-cde4-11eb-8790-90775898e1a5.png)
+
+**Como foi o processo de produção do seu projeto “Piscinas no Pinheiros” para a Virada Sustentável de 2011? Por que ele não se concretizou(qual foi a maior dificuldade)?**
+
+O projeto nasceu como um convite para o renomado artista plástico com o intuito de colocar em prática suas ideias “piradas” para promover uma reflexão sobre a sustentabilidade: a instalação de  piscinas de fibra de vidro cheias de água limpa no meio do Rio Pinheiros com água tratada do próprio rio. Porém, por ser um projeto complexo e grande com diversos maquinários(guindaste e caminhão-pipa) e que precisaria de diversas autorizações(SABESP), não foi possível arrecadar o custo necessário e a ideia foi deixada de lado, mesmo com alguns convites durante os anos da própria Virada Sustentável, que acabou sumindo e deixando o artista sem entender. Atualmente, o artista está com o projeto desenvolvido e só está esperando o convite de alguém que gostaria de produzir e lidar com sua complexidade para poder executá-lo...
