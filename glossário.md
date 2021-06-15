@@ -7,6 +7,8 @@
 
 [[Adesão e Coesão]] (Química, Física e Biologia) - João Pedro
 
+[[Balanceamento de reações químicas]]
+
 [[Degradê]] (Técnica e Programação) - Alexandre
 
 [[Ianelli]] (Artista) - Arcangelo Ianelli
