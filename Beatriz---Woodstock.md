@@ -1,1 +1,1 @@
-aula de artes 
+"Quando entrei na faculdade caiu uma bomba atômica n aminha cabeça, e foi o festival Woodstock, onde todos os costumes que eram proibidos foram liberados. Hoje vocês transam com a namorada, porque nós abrimos essa porta, minha geração abriu essa porta." 
