@@ -9,3 +9,5 @@ Frases da entrevista eleitas por vocês:
 [[Beatriz - Woodstock]] 
 
 [[Antônio- Avanço tecnológico]] 
+
+[[benjamim- a imagem]] 
