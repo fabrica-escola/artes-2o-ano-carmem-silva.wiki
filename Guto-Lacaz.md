@@ -8,6 +8,6 @@ Frases da entrevista eleitas por vocês:
 
 [[Beatriz - Woodstock]] 
 
-[[Antônio- Avanço tecnológico]] 
+[[Antônio - Avanço tecnológico]] 
 
 [[benjamim - a frase]] 
