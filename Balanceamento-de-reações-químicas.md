@@ -1,3 +1,5 @@
+(https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_en.html) - Simulador
+
 [[Coeficiente]]
 
 [[Índice]]
