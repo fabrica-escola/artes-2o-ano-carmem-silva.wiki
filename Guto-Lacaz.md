@@ -5,4 +5,5 @@ Frases da entrevista eleitas por vocês:
 [[Duda - Guto "Roqueiro']]
 
 [[João Gabriel - Woodstock]]
+
 [[Beatriz - Woodstock]] 
