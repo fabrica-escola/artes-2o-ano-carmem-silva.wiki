@@ -3,3 +3,5 @@ Frases da entrevista eleitas por vocês:
 [[João Pedro - Projeto “Piscinas no Pinheiros”]]
 
 [[Duda - Guto "Roqueiro']]
+
+[[João Gabriel - Woodstock]]
