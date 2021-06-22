@@ -7,7 +7,7 @@
 
 [[Adesão e Coesão]] (Química, Física e Biologia) - João Pedro
 
-[[Balanceamento de reações químicas]]
+[[Balanceamento de reações químicas]] - Atividade 2021_06_15
 
 [[Degradê]] (Técnica e Programação) - Alexandre
 
@@ -42,7 +42,7 @@
 
 [[Solúvel]] (Química) - Julio Talib
 
-[[Tabela periódica dos elementos]]
+[[Tabela periódica dos elementos]] - Atividade 2021_06_15
 
 [[Tensão Superficial]] - Atividade 2021_03_30
 
