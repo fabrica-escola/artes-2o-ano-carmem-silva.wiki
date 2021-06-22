@@ -1,7 +1,7 @@
 ## Glossário Ilustrado do Eixo Artes
 
 Ácidos, bases e sais (Química) - Atividade Retícula 2021_05_18
-- [Simulador](https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_en.html)
+- [Simulador PH](https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_en.html)
 - [[Ácidos]]
 - [[Sais]]
 - [[Bases/Alcalinos]]
