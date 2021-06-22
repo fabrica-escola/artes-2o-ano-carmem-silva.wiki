@@ -1,0 +1,1 @@
+Guto Lacaz disse que, assim como rockeiro, foi Hippie, isso em sua adolescência    
