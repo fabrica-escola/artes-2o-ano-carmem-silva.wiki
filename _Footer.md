@@ -1,1 +1,1 @@
-blob:https://web.whatsapp.com/38c54655-459e-4b7e-b82f-7c4a05069e63
+file:///C:/Users/2020/Downloads/WhatsApp%20Image%202021-06-22%20at%2011.40.04.jpeg
