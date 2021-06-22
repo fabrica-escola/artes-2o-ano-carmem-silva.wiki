@@ -1,0 +1,5 @@
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fpencefundamental.wordpress.com%2Ftag%2Fobras-de-guto-lacaz%2F&psig=AOvVaw0IBnrBHFbh4tGxpejXA3qv&ust=1624459808632000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCNio1dq-q_ECFQAAAAAdAAAAABAD
+
+"Vivo perseguindo novidades, sou novidadeiro, sempre que sai alguma novidade vou na santa Efigênia ou em lojas pegue e faça e vou comprando, para incorporar num trabalho futuro" [...] "Eu preciso disso, alimentar a criação, raio laser, drones, solenoide fiz um trabalho só com solenoides" [...] "Gosto muito de tecnologia em geral, aviação, trem elétrico, barco, acho o fenômeno da flutuação maravilhoso."
+
+Achei legal o fato de comprar materiais em lojas de baixo custo e fazer diversos trabalhos e exposições utilizando estes objetos, fazendo obras mais simples porem com um significado complexo. 
