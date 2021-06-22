@@ -1,4 +1,4 @@
-(https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_en.html) - Simulador
+- [Simulador]_(https://phet.colorado.edu/sims/html/balancing-chemical-equations/latest/balancing-chemical-equations_en.html)
 
 [[Coeficiente]]
 
