@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/69651074/122929565-7b4e5c00-d341-11eb-8f90-145b01bd8430.png)
+![image](https://user-images.githubusercontent.com/69651074/122930083-0891b080-d342-11eb-898d-b43fba5464ca.png)
 ```
 "Eu sou roqueiro, minha formação é rock in roll. [...] "Eu gosto de rock pesado"
 ´´´
