@@ -41,6 +41,8 @@
 
 [[Solução]] (Química) - João Pedro
 
+[Simulador Concentração de Soluções(Saturação)](https://phet.colorado.edu/sims/html/ph-scale-basics/latest/ph-scale-basics_en.html)
+
 [[Solúvel]] (Química) - Julio Talib
 
 [[Tabela periódica dos elementos]] - Atividade 2021_06_15
