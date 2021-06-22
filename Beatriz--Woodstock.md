@@ -1,0 +1,1 @@
+" Quando entrei na faculdade, caiu uma bomba atômica na minha cabeça, e foi o festival Woodstock, onde todos os costumes que eram proibidos foram liberados. Hoje vocês transam com a namorada, porque nós, abrimos essa porta, nossa geração abriu essa porta." 
