@@ -7,3 +7,5 @@ Frases da entrevista eleitas por vocês:
 [[João Gabriel - Woodstock]]
 
 [[Beatriz - Woodstock]] 
+
+[[Antônio- Avanço tecnológico]] 
