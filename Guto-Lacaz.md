@@ -10,4 +10,4 @@ Frases da entrevista eleitas por vocês:
 
 [[Antônio- Avanço tecnológico]] 
 
-[[benjamim- a imagem]] 
+[[benjamim - a frase]] 
