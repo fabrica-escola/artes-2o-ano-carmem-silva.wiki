@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/69651074/122931283-1d227880-d343-11eb-805b-8b9450f4c7be.png)
+"""
 # # Reação animada com programação 
 elementos = [
     ("N", (100, 200), (300, 230)),  # símbolo, (x1, y1), (x2, y2)
