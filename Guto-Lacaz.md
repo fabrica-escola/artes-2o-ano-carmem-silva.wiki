@@ -11,3 +11,5 @@ Frases da entrevista eleitas por vocês:
 [[Antônio - Avanço tecnológico]] 
 
 [[benjamim - a frase]] 
+
+[[Ian - Guto na paz]]
